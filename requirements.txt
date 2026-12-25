@@ -1,0 +1,17 @@
+# Indispensables
+pandas
+numpy
+matplotlib
+# Actuariat et statistiques
+scipy
+statsmodels
+lifelines
+scikit-learn
+# MySQL et Excel
+sqlalchemy
+pymysql
+cryptography
+openpyxl
+# Notebooks
+jupyter
+# Facultatif, a installer separement : chainladder, seaborn, xgboost, shap, streamlit

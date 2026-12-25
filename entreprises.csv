@@ -1,0 +1,301 @@
+id_entreprise,secteur,region,tranche_effectif,effectif_initial
+1,Banque et assurance,Pays de la Loire,20 à 49,32
+2,Construction,Île-de-France,50 à 249,110
+3,Numérique,Nouvelle-Aquitaine,Moins de 20,12
+4,Banque et assurance,Auvergne-Rhône-Alpes,20 à 49,33
+5,Industrie,Hauts-de-France,50 à 249,127
+6,Industrie,Île-de-France,Moins de 20,6
+7,Santé et action sociale,Occitanie,20 à 49,34
+8,Commerce,Bretagne,50 à 249,63
+9,Services aux entreprises,Auvergne-Rhône-Alpes,Moins de 20,11
+10,Commerce,Provence-Alpes-Côte d'Azur,Moins de 20,13
+11,Industrie,Nouvelle-Aquitaine,20 à 49,40
+12,Industrie,Pays de la Loire,Moins de 20,6
+13,Construction,Provence-Alpes-Côte d'Azur,20 à 49,26
+14,Services aux entreprises,Grand Est,Moins de 20,6
+15,Numérique,Hauts-de-France,20 à 49,21
+16,Commerce,Occitanie,20 à 49,29
+17,Industrie,Île-de-France,20 à 49,21
+18,Banque et assurance,Île-de-France,50 à 249,83
+19,Banque et assurance,Pays de la Loire,20 à 49,36
+20,Transport et logistique,Nouvelle-Aquitaine,50 à 249,64
+21,Services aux entreprises,Occitanie,50 à 249,51
+22,Construction,Nouvelle-Aquitaine,20 à 49,20
+23,Construction,Nouvelle-Aquitaine,Moins de 20,19
+24,Commerce,Normandie,Moins de 20,15
+25,Santé et action sociale,Provence-Alpes-Côte d'Azur,20 à 49,44
+26,Numérique,Bretagne,20 à 49,29
+27,Santé et action sociale,Île-de-France,20 à 49,33
+28,Construction,Île-de-France,50 à 249,55
+29,Santé et action sociale,Hauts-de-France,Moins de 20,18
+30,Banque et assurance,Auvergne-Rhône-Alpes,50 à 249,113
+31,Santé et action sociale,Île-de-France,50 à 249,75
+32,Transport et logistique,Provence-Alpes-Côte d'Azur,50 à 249,212
+33,Industrie,Hauts-de-France,20 à 49,35
+34,Transport et logistique,Nouvelle-Aquitaine,Moins de 20,18
+35,Services aux entreprises,Auvergne-Rhône-Alpes,20 à 49,38
+36,Services aux entreprises,Bretagne,Moins de 20,16
+37,Industrie,Auvergne-Rhône-Alpes,20 à 49,33
+38,Transport et logistique,Nouvelle-Aquitaine,50 à 249,134
+39,Services aux entreprises,Nouvelle-Aquitaine,50 à 249,101
+40,Industrie,Île-de-France,50 à 249,54
+41,Banque et assurance,Nouvelle-Aquitaine,20 à 49,48
+42,Commerce,Pays de la Loire,20 à 49,36
+43,Transport et logistique,Nouvelle-Aquitaine,20 à 49,33
+44,Banque et assurance,Bretagne,20 à 49,35
+45,Santé et action sociale,Nouvelle-Aquitaine,20 à 49,20
+46,Commerce,Nouvelle-Aquitaine,50 à 249,85
+47,Numérique,Occitanie,20 à 49,49
+48,Numérique,Auvergne-Rhône-Alpes,20 à 49,33
+49,Commerce,Bourgogne-Franche-Comté,Moins de 20,9
+50,Santé et action sociale,Nouvelle-Aquitaine,50 à 249,99
+51,Banque et assurance,Occitanie,50 à 249,142
+52,Industrie,Île-de-France,50 à 249,51
+53,Banque et assurance,Île-de-France,Moins de 20,12
+54,Industrie,Île-de-France,20 à 49,21
+55,Services aux entreprises,Île-de-France,Moins de 20,6
+56,Industrie,Provence-Alpes-Côte d'Azur,20 à 49,32
+57,Commerce,Pays de la Loire,20 à 49,35
+58,Numérique,Île-de-France,Moins de 20,6
+59,Numérique,Grand Est,20 à 49,32
+60,Santé et action sociale,Occitanie,50 à 249,114
+61,Santé et action sociale,Provence-Alpes-Côte d'Azur,Moins de 20,13
+62,Santé et action sociale,Grand Est,Moins de 20,10
+63,Transport et logistique,Bourgogne-Franche-Comté,Moins de 20,6
+64,Industrie,Occitanie,20 à 49,29
+65,Numérique,Provence-Alpes-Côte d'Azur,50 à 249,80
+66,Transport et logistique,Bretagne,20 à 49,47
+67,Commerce,Provence-Alpes-Côte d'Azur,20 à 49,47
+68,Industrie,Hauts-de-France,Moins de 20,17
+69,Services aux entreprises,Île-de-France,Moins de 20,13
+70,Santé et action sociale,Grand Est,50 à 249,112
+71,Commerce,Pays de la Loire,Moins de 20,16
+72,Construction,Grand Est,20 à 49,22
+73,Santé et action sociale,Pays de la Loire,20 à 49,36
+74,Banque et assurance,Auvergne-Rhône-Alpes,50 à 249,160
+75,Services aux entreprises,Pays de la Loire,20 à 49,25
+76,Construction,Bretagne,50 à 249,74
+77,Santé et action sociale,Auvergne-Rhône-Alpes,Moins de 20,8
+78,Industrie,Bretagne,50 à 249,83
+79,Commerce,Bretagne,20 à 49,36
+80,Industrie,Auvergne-Rhône-Alpes,50 à 249,51
+81,Services aux entreprises,Pays de la Loire,50 à 249,83
+82,Commerce,Grand Est,20 à 49,24
+83,Industrie,Pays de la Loire,20 à 49,20
+84,Santé et action sociale,Nouvelle-Aquitaine,20 à 49,29
+85,Commerce,Île-de-France,20 à 49,49
+86,Transport et logistique,Grand Est,250 et plus,426
+87,Services aux entreprises,Île-de-France,Moins de 20,14
+88,Construction,Grand Est,Moins de 20,6
+89,Construction,Bretagne,50 à 249,242
+90,Industrie,Grand Est,50 à 249,92
+91,Banque et assurance,Provence-Alpes-Côte d'Azur,Moins de 20,19
+92,Industrie,Provence-Alpes-Côte d'Azur,250 et plus,311
+93,Transport et logistique,Auvergne-Rhône-Alpes,Moins de 20,7
+94,Transport et logistique,Centre-Val de Loire,20 à 49,26
+95,Industrie,Île-de-France,Moins de 20,14
+96,Banque et assurance,Bretagne,20 à 49,25
+97,Commerce,Auvergne-Rhône-Alpes,20 à 49,23
+98,Services aux entreprises,Nouvelle-Aquitaine,Moins de 20,10
+99,Santé et action sociale,Provence-Alpes-Côte d'Azur,50 à 249,79
+100,Commerce,Pays de la Loire,20 à 49,22
+101,Industrie,Auvergne-Rhône-Alpes,50 à 249,112
+102,Commerce,Provence-Alpes-Côte d'Azur,50 à 249,108
+103,Numérique,Occitanie,20 à 49,27
+104,Transport et logistique,Grand Est,20 à 49,31
+105,Industrie,Grand Est,50 à 249,155
+106,Commerce,Occitanie,Moins de 20,6
+107,Commerce,Pays de la Loire,Moins de 20,19
+108,Numérique,Bourgogne-Franche-Comté,20 à 49,40
+109,Services aux entreprises,Nouvelle-Aquitaine,Moins de 20,11
+110,Industrie,Île-de-France,Moins de 20,6
+111,Numérique,Hauts-de-France,50 à 249,181
+112,Banque et assurance,Île-de-France,50 à 249,70
+113,Banque et assurance,Bretagne,20 à 49,20
+114,Banque et assurance,Hauts-de-France,250 et plus,261
+115,Industrie,Bourgogne-Franche-Comté,Moins de 20,14
+116,Transport et logistique,Nouvelle-Aquitaine,Moins de 20,18
+117,Commerce,Nouvelle-Aquitaine,20 à 49,22
+118,Transport et logistique,Île-de-France,20 à 49,27
+119,Numérique,Grand Est,20 à 49,21
+120,Banque et assurance,Normandie,50 à 249,63
+121,Transport et logistique,Île-de-France,Moins de 20,15
+122,Commerce,Occitanie,50 à 249,56
+123,Santé et action sociale,Normandie,50 à 249,83
+124,Numérique,Bretagne,50 à 249,53
+125,Transport et logistique,Auvergne-Rhône-Alpes,50 à 249,76
+126,Santé et action sociale,Île-de-France,20 à 49,40
+127,Industrie,Provence-Alpes-Côte d'Azur,Moins de 20,11
+128,Santé et action sociale,Île-de-France,20 à 49,46
+129,Transport et logistique,Île-de-France,Moins de 20,6
+130,Transport et logistique,Île-de-France,20 à 49,25
+131,Commerce,Auvergne-Rhône-Alpes,50 à 249,95
+132,Services aux entreprises,Occitanie,20 à 49,35
+133,Industrie,Provence-Alpes-Côte d'Azur,20 à 49,42
+134,Services aux entreprises,Grand Est,Moins de 20,9
+135,Construction,Île-de-France,20 à 49,46
+136,Construction,Auvergne-Rhône-Alpes,Moins de 20,6
+137,Industrie,Occitanie,250 et plus,368
+138,Construction,Île-de-France,Moins de 20,19
+139,Numérique,Bretagne,50 à 249,63
+140,Construction,Nouvelle-Aquitaine,20 à 49,24
+141,Commerce,Occitanie,20 à 49,20
+142,Banque et assurance,Auvergne-Rhône-Alpes,20 à 49,36
+143,Commerce,Occitanie,20 à 49,37
+144,Commerce,Île-de-France,20 à 49,47
+145,Numérique,Provence-Alpes-Côte d'Azur,20 à 49,24
+146,Numérique,Pays de la Loire,20 à 49,43
+147,Santé et action sociale,Île-de-France,50 à 249,97
+148,Services aux entreprises,Occitanie,20 à 49,22
+149,Construction,Île-de-France,50 à 249,118
+150,Commerce,Grand Est,Moins de 20,11
+151,Industrie,Auvergne-Rhône-Alpes,50 à 249,55
+152,Industrie,Île-de-France,20 à 49,45
+153,Industrie,Centre-Val de Loire,Moins de 20,6
+154,Commerce,Bourgogne-Franche-Comté,50 à 249,51
+155,Numérique,Île-de-France,250 et plus,339
+156,Industrie,Auvergne-Rhône-Alpes,20 à 49,34
+157,Industrie,Provence-Alpes-Côte d'Azur,20 à 49,22
+158,Santé et action sociale,Grand Est,20 à 49,20
+159,Commerce,Île-de-France,20 à 49,42
+160,Construction,Nouvelle-Aquitaine,50 à 249,62
+161,Banque et assurance,Auvergne-Rhône-Alpes,20 à 49,30
+162,Banque et assurance,Auvergne-Rhône-Alpes,Moins de 20,13
+163,Commerce,Bourgogne-Franche-Comté,20 à 49,24
+164,Transport et logistique,Grand Est,50 à 249,103
+165,Commerce,Centre-Val de Loire,Moins de 20,18
+166,Numérique,Auvergne-Rhône-Alpes,20 à 49,28
+167,Commerce,Île-de-France,Moins de 20,11
+168,Services aux entreprises,Auvergne-Rhône-Alpes,20 à 49,20
+169,Banque et assurance,Île-de-France,50 à 249,93
+170,Construction,Pays de la Loire,Moins de 20,16
+171,Industrie,Bourgogne-Franche-Comté,50 à 249,63
+172,Industrie,Bourgogne-Franche-Comté,Moins de 20,9
+173,Services aux entreprises,Nouvelle-Aquitaine,50 à 249,59
+174,Industrie,Île-de-France,50 à 249,81
+175,Transport et logistique,Occitanie,50 à 249,89
+176,Santé et action sociale,Île-de-France,20 à 49,23
+177,Banque et assurance,Provence-Alpes-Côte d'Azur,50 à 249,60
+178,Industrie,Normandie,50 à 249,148
+179,Numérique,Auvergne-Rhône-Alpes,Moins de 20,13
+180,Construction,Hauts-de-France,Moins de 20,7
+181,Commerce,Provence-Alpes-Côte d'Azur,20 à 49,37
+182,Services aux entreprises,Île-de-France,Moins de 20,15
+183,Numérique,Hauts-de-France,20 à 49,34
+184,Banque et assurance,Île-de-France,Moins de 20,6
+185,Services aux entreprises,Bretagne,20 à 49,41
+186,Construction,Occitanie,Moins de 20,15
+187,Commerce,Occitanie,20 à 49,29
+188,Commerce,Île-de-France,Moins de 20,10
+189,Commerce,Île-de-France,50 à 249,65
+190,Banque et assurance,Île-de-France,20 à 49,25
+191,Commerce,Bretagne,50 à 249,141
+192,Transport et logistique,Île-de-France,50 à 249,62
+193,Industrie,Île-de-France,50 à 249,52
+194,Commerce,Île-de-France,20 à 49,39
+195,Santé et action sociale,Grand Est,Moins de 20,6
+196,Commerce,Auvergne-Rhône-Alpes,Moins de 20,13
+197,Santé et action sociale,Grand Est,20 à 49,35
+198,Commerce,Occitanie,20 à 49,24
+199,Construction,Bretagne,20 à 49,27
+200,Banque et assurance,Provence-Alpes-Côte d'Azur,20 à 49,23
+201,Commerce,Hauts-de-France,20 à 49,32
+202,Santé et action sociale,Provence-Alpes-Côte d'Azur,50 à 249,56
+203,Services aux entreprises,Bretagne,Moins de 20,15
+204,Commerce,Île-de-France,50 à 249,127
+205,Numérique,Grand Est,Moins de 20,17
+206,Construction,Auvergne-Rhône-Alpes,Moins de 20,12
+207,Transport et logistique,Île-de-France,Moins de 20,15
+208,Construction,Provence-Alpes-Côte d'Azur,50 à 249,120
+209,Construction,Auvergne-Rhône-Alpes,Moins de 20,8
+210,Transport et logistique,Occitanie,Moins de 20,6
+211,Numérique,Pays de la Loire,50 à 249,81
+212,Transport et logistique,Pays de la Loire,20 à 49,26
+213,Industrie,Centre-Val de Loire,20 à 49,40
+214,Santé et action sociale,Île-de-France,Moins de 20,14
+215,Industrie,Île-de-France,Moins de 20,10
+216,Commerce,Pays de la Loire,20 à 49,26
+217,Services aux entreprises,Grand Est,50 à 249,237
+218,Commerce,Bourgogne-Franche-Comté,20 à 49,24
+219,Numérique,Île-de-France,20 à 49,27
+220,Services aux entreprises,Occitanie,Moins de 20,13
+221,Industrie,Normandie,50 à 249,106
+222,Santé et action sociale,Occitanie,Moins de 20,13
+223,Banque et assurance,Île-de-France,50 à 249,142
+224,Transport et logistique,Île-de-France,Moins de 20,7
+225,Transport et logistique,Auvergne-Rhône-Alpes,50 à 249,83
+226,Services aux entreprises,Normandie,50 à 249,81
+227,Services aux entreprises,Auvergne-Rhône-Alpes,Moins de 20,15
+228,Numérique,Auvergne-Rhône-Alpes,20 à 49,39
+229,Santé et action sociale,Auvergne-Rhône-Alpes,50 à 249,102
+230,Banque et assurance,Île-de-France,Moins de 20,8
+231,Commerce,Hauts-de-France,Moins de 20,16
+232,Construction,Nouvelle-Aquitaine,20 à 49,34
+233,Transport et logistique,Auvergne-Rhône-Alpes,20 à 49,35
+234,Commerce,Bretagne,20 à 49,43
+235,Commerce,Occitanie,20 à 49,35
+236,Transport et logistique,Île-de-France,50 à 249,53
+237,Services aux entreprises,Grand Est,Moins de 20,17
+238,Transport et logistique,Pays de la Loire,20 à 49,31
+239,Industrie,Nouvelle-Aquitaine,Moins de 20,16
+240,Industrie,Île-de-France,50 à 249,137
+241,Construction,Île-de-France,Moins de 20,10
+242,Transport et logistique,Hauts-de-France,50 à 249,223
+243,Santé et action sociale,Provence-Alpes-Côte d'Azur,50 à 249,93
+244,Santé et action sociale,Île-de-France,Moins de 20,10
+245,Services aux entreprises,Centre-Val de Loire,Moins de 20,17
+246,Services aux entreprises,Nouvelle-Aquitaine,20 à 49,32
+247,Construction,Bretagne,20 à 49,32
+248,Commerce,Grand Est,20 à 49,33
+249,Construction,Île-de-France,Moins de 20,10
+250,Commerce,Pays de la Loire,50 à 249,64
+251,Construction,Hauts-de-France,50 à 249,107
+252,Industrie,Hauts-de-France,20 à 49,48
+253,Services aux entreprises,Grand Est,Moins de 20,6
+254,Construction,Île-de-France,Moins de 20,7
+255,Services aux entreprises,Hauts-de-France,Moins de 20,17
+256,Services aux entreprises,Occitanie,Moins de 20,16
+257,Industrie,Île-de-France,Moins de 20,17
+258,Numérique,Occitanie,Moins de 20,6
+259,Santé et action sociale,Île-de-France,20 à 49,22
+260,Transport et logistique,Grand Est,250 et plus,356
+261,Numérique,Auvergne-Rhône-Alpes,50 à 249,247
+262,Numérique,Auvergne-Rhône-Alpes,20 à 49,25
+263,Commerce,Auvergne-Rhône-Alpes,50 à 249,90
+264,Transport et logistique,Île-de-France,20 à 49,20
+265,Industrie,Bretagne,Moins de 20,9
+266,Services aux entreprises,Pays de la Loire,Moins de 20,6
+267,Construction,Pays de la Loire,Moins de 20,9
+268,Construction,Nouvelle-Aquitaine,50 à 249,53
+269,Commerce,Île-de-France,Moins de 20,19
+270,Santé et action sociale,Île-de-France,Moins de 20,18
+271,Numérique,Auvergne-Rhône-Alpes,Moins de 20,6
+272,Services aux entreprises,Île-de-France,50 à 249,69
+273,Banque et assurance,Auvergne-Rhône-Alpes,250 et plus,327
+274,Santé et action sociale,Provence-Alpes-Côte d'Azur,50 à 249,65
+275,Commerce,Provence-Alpes-Côte d'Azur,20 à 49,21
+276,Industrie,Pays de la Loire,Moins de 20,9
+277,Banque et assurance,Auvergne-Rhône-Alpes,50 à 249,178
+278,Construction,Bretagne,Moins de 20,9
+279,Commerce,Bourgogne-Franche-Comté,Moins de 20,16
+280,Commerce,Île-de-France,50 à 249,102
+281,Commerce,Nouvelle-Aquitaine,50 à 249,107
+282,Services aux entreprises,Auvergne-Rhône-Alpes,50 à 249,241
+283,Industrie,Île-de-France,50 à 249,91
+284,Santé et action sociale,Pays de la Loire,250 et plus,300
+285,Banque et assurance,Nouvelle-Aquitaine,50 à 249,210
+286,Construction,Auvergne-Rhône-Alpes,20 à 49,23
+287,Commerce,Hauts-de-France,Moins de 20,19
+288,Commerce,Occitanie,Moins de 20,9
+289,Services aux entreprises,Île-de-France,Moins de 20,6
+290,Services aux entreprises,Île-de-France,20 à 49,22
+291,Numérique,Nouvelle-Aquitaine,20 à 49,34
+292,Services aux entreprises,Hauts-de-France,Moins de 20,18
+293,Construction,Auvergne-Rhône-Alpes,50 à 249,74
+294,Commerce,Hauts-de-France,Moins de 20,9
+295,Industrie,Île-de-France,Moins de 20,10
+296,Industrie,Provence-Alpes-Côte d'Azur,Moins de 20,14
+297,Construction,Provence-Alpes-Côte d'Azur,Moins de 20,12
+298,Banque et assurance,Île-de-France,50 à 249,89
+299,Commerce,Grand Est,20 à 49,48
+300,Transport et logistique,Île-de-France,Moins de 20,9
